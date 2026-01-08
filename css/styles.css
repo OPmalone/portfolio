@@ -6,9 +6,15 @@ body {
     padding-top: 70px;
     background-color: #0d1117;
     color: #c9d1d9;
+    min-height: 100vh;
 }
 
 .custom-nav {
     background-color: #0d1117;
     color: #c9d1d9;
+}
+
+footer {
+    padding: 15px;
+    
 }
